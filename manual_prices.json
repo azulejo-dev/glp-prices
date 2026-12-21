@@ -1,0 +1,27 @@
+{
+  "_how_to_update": "Lilly blocks automatic price checks. When Lilly changes a price, edit the numbers below, change 'checked' to today's date (YYYY-MM-DD), and commit. Prices come from LillyDirect.",
+  "checked": "2026-12-21",
+  "medications": [
+    {
+      "id": "zepbound_pen",
+      "source": "https://lilly.com/lillydirect/medicines/zepbound",
+      "savings": "https://lilly.com/lillydirect/medicines/zepbound",
+      "doses": [
+        { "dose": "2.5 mg", "usd": 299 },
+        { "dose": "5 mg", "usd": 399 },
+        { "dose": "7.5–15 mg", "usd": 449, "refill45": true }
+      ]
+    },
+    {
+      "id": "foundayo",
+      "source": "https://lilly.com/lillydirect/medicines/foundayo",
+      "savings": "https://enrollment.foundayoselfpay.lilly.com/enroll/start",
+      "doses": [
+        { "dose": "0.8 mg", "usd": 149 },
+        { "dose": "2.5 mg", "usd": 199 },
+        { "dose": "5.5–9 mg", "usd": 299 },
+        { "dose": "14.5–17.2 mg", "usd": 299, "refill45": true }
+      ]
+    }
+  ]
+}
