@@ -1,0 +1,116 @@
+{
+  "last_updated_utc": "2026-12-21T15:49:00+00:00",
+  "sources": {
+    "novocare": {
+      "status": "ok",
+      "checked_utc": "2026-12-21T15:49:00+00:00",
+      "last_ok_utc": "2026-12-21T15:49:00+00:00"
+    },
+    "manual": {
+      "status": "ok",
+      "checked": "2026-12-21"
+    }
+  },
+  "medications": [
+    {
+      "id": "wegovy_pill",
+      "doses": [
+        {
+          "dose": "1.5 mg",
+          "usd": 149
+        },
+        {
+          "dose": "4 mg",
+          "usd": 199
+        },
+        {
+          "dose": "higher",
+          "usd": 299
+        }
+      ],
+      "from_usd": 149,
+      "source": "https://www.novocare.com/obesity/products/wegovy/savings-offer.html",
+      "savings": "https://www.wegovy.com/coverage-and-savings/wegovy-coverage-options.html",
+      "manual": false,
+      "status": "ok",
+      "checked": "2026-12-21T15:49:00+00:00"
+    },
+    {
+      "id": "wegovy_pen",
+      "price_usd": 349,
+      "source": "https://www.novocare.com/obesity/products/wegovy/savings-offer.html",
+      "savings": "https://www.wegovy.com/coverage-and-savings/wegovy-coverage-options.html",
+      "manual": false,
+      "status": "ok",
+      "checked": "2026-12-21T15:49:00+00:00",
+      "hd_usd": 399,
+      "intro": {
+        "usd": 199,
+        "fills": 2,
+        "ends": "December 31, 2026"
+      }
+    },
+    {
+      "id": "zepbound_pen",
+      "source": "https://lilly.com/lillydirect/medicines/zepbound",
+      "savings": "https://lilly.com/lillydirect/medicines/zepbound",
+      "doses": [
+        {
+          "dose": "2.5 mg",
+          "usd": 299
+        },
+        {
+          "dose": "5 mg",
+          "usd": 399
+        },
+        {
+          "dose": "7.5–15 mg",
+          "usd": 449,
+          "refill45": true
+        }
+      ],
+      "from_usd": 299,
+      "manual": true,
+      "status": "manual",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "foundayo",
+      "source": "https://lilly.com/lillydirect/medicines/foundayo",
+      "savings": "https://enrollment.foundayoselfpay.lilly.com/enroll/start",
+      "doses": [
+        {
+          "dose": "0.8 mg",
+          "usd": 149
+        },
+        {
+          "dose": "2.5 mg",
+          "usd": 199
+        },
+        {
+          "dose": "5.5–9 mg",
+          "usd": 299
+        },
+        {
+          "dose": "14.5–17.2 mg",
+          "usd": 299,
+          "refill45": true
+        }
+      ],
+      "from_usd": 149,
+      "manual": true,
+      "status": "manual",
+      "checked": "2026-12-21"
+    }
+  ],
+  "novocare_raw": {
+    "pill_1_5mg": 149,
+    "pill_4mg": 199,
+    "pill_higher": 299,
+    "pen_standard": 349,
+    "pen_hd": 399,
+    "intro_price": 199,
+    "intro_fills": 2,
+    "intro_ends": "December 31, 2026"
+  }
+}
